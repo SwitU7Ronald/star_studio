@@ -1,0 +1,2125 @@
+{
+  "title": "Rockstar PAD20 Full Backup - 2026-10-31",
+  "description": "",
+  "createdAt": "2026-10-31T02:21:52.034754",
+  "hardwareModel": "Rockstar PAD20 PRO ADVANCED",
+  "deviceUsbVidPid": "VID_0A67&PID_8E00",
+  "appVersion": "2.0.0",
+  "firmwareRomProtection": "Active (Factory ROM 001-050 read-only, User Flash 051-100 backed up)",
+  "summary": {
+    "totalFiles": 301,
+    "kitCount": 100,
+    "patternCount": 100,
+    "songCount": 100,
+    "mapCount": 1
+  },
+  "files": [
+    {
+      "fileName": "Kit001.kit",
+      "fileType": "kit",
+      "slotNumber": 1,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit002.kit",
+      "fileType": "kit",
+      "slotNumber": 2,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit003.kit",
+      "fileType": "kit",
+      "slotNumber": 3,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit004.kit",
+      "fileType": "kit",
+      "slotNumber": 4,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit005.kit",
+      "fileType": "kit",
+      "slotNumber": 5,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit006.kit",
+      "fileType": "kit",
+      "slotNumber": 6,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit007.kit",
+      "fileType": "kit",
+      "slotNumber": 7,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit008.kit",
+      "fileType": "kit",
+      "slotNumber": 8,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit009.kit",
+      "fileType": "kit",
+      "slotNumber": 9,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit010.kit",
+      "fileType": "kit",
+      "slotNumber": 10,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit011.kit",
+      "fileType": "kit",
+      "slotNumber": 11,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit012.kit",
+      "fileType": "kit",
+      "slotNumber": 12,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit013.kit",
+      "fileType": "kit",
+      "slotNumber": 13,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit014.kit",
+      "fileType": "kit",
+      "slotNumber": 14,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit015.kit",
+      "fileType": "kit",
+      "slotNumber": 15,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit016.kit",
+      "fileType": "kit",
+      "slotNumber": 16,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit017.kit",
+      "fileType": "kit",
+      "slotNumber": 17,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit018.kit",
+      "fileType": "kit",
+      "slotNumber": 18,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit019.kit",
+      "fileType": "kit",
+      "slotNumber": 19,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit020.kit",
+      "fileType": "kit",
+      "slotNumber": 20,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit021.kit",
+      "fileType": "kit",
+      "slotNumber": 21,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit022.kit",
+      "fileType": "kit",
+      "slotNumber": 22,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit023.kit",
+      "fileType": "kit",
+      "slotNumber": 23,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit024.kit",
+      "fileType": "kit",
+      "slotNumber": 24,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit025.kit",
+      "fileType": "kit",
+      "slotNumber": 25,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit026.kit",
+      "fileType": "kit",
+      "slotNumber": 26,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit027.kit",
+      "fileType": "kit",
+      "slotNumber": 27,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit028.kit",
+      "fileType": "kit",
+      "slotNumber": 28,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit029.kit",
+      "fileType": "kit",
+      "slotNumber": 29,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit030.kit",
+      "fileType": "kit",
+      "slotNumber": 30,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit031.kit",
+      "fileType": "kit",
+      "slotNumber": 31,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit032.kit",
+      "fileType": "kit",
+      "slotNumber": 32,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit033.kit",
+      "fileType": "kit",
+      "slotNumber": 33,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit034.kit",
+      "fileType": "kit",
+      "slotNumber": 34,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit035.kit",
+      "fileType": "kit",
+      "slotNumber": 35,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit036.kit",
+      "fileType": "kit",
+      "slotNumber": 36,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit037.kit",
+      "fileType": "kit",
+      "slotNumber": 37,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit038.kit",
+      "fileType": "kit",
+      "slotNumber": 38,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit039.kit",
+      "fileType": "kit",
+      "slotNumber": 39,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit040.kit",
+      "fileType": "kit",
+      "slotNumber": 40,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit041.kit",
+      "fileType": "kit",
+      "slotNumber": 41,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit042.kit",
+      "fileType": "kit",
+      "slotNumber": 42,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit043.kit",
+      "fileType": "kit",
+      "slotNumber": 43,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit044.kit",
+      "fileType": "kit",
+      "slotNumber": 44,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit045.kit",
+      "fileType": "kit",
+      "slotNumber": 45,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit046.kit",
+      "fileType": "kit",
+      "slotNumber": 46,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit047.kit",
+      "fileType": "kit",
+      "slotNumber": 47,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit048.kit",
+      "fileType": "kit",
+      "slotNumber": 48,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit049.kit",
+      "fileType": "kit",
+      "slotNumber": 49,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit050.kit",
+      "fileType": "kit",
+      "slotNumber": 50,
+      "sizeBytes": 384,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Kit051.kit",
+      "fileType": "kit",
+      "slotNumber": 51,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit052.kit",
+      "fileType": "kit",
+      "slotNumber": 52,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit053.kit",
+      "fileType": "kit",
+      "slotNumber": 53,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit054.kit",
+      "fileType": "kit",
+      "slotNumber": 54,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit055.kit",
+      "fileType": "kit",
+      "slotNumber": 55,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit056.kit",
+      "fileType": "kit",
+      "slotNumber": 56,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit057.kit",
+      "fileType": "kit",
+      "slotNumber": 57,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit058.kit",
+      "fileType": "kit",
+      "slotNumber": 58,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit059.kit",
+      "fileType": "kit",
+      "slotNumber": 59,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit060.kit",
+      "fileType": "kit",
+      "slotNumber": 60,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit061.kit",
+      "fileType": "kit",
+      "slotNumber": 61,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit062.kit",
+      "fileType": "kit",
+      "slotNumber": 62,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit063.kit",
+      "fileType": "kit",
+      "slotNumber": 63,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit064.kit",
+      "fileType": "kit",
+      "slotNumber": 64,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit065.kit",
+      "fileType": "kit",
+      "slotNumber": 65,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit066.kit",
+      "fileType": "kit",
+      "slotNumber": 66,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit067.kit",
+      "fileType": "kit",
+      "slotNumber": 67,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit068.kit",
+      "fileType": "kit",
+      "slotNumber": 68,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit069.kit",
+      "fileType": "kit",
+      "slotNumber": 69,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit070.kit",
+      "fileType": "kit",
+      "slotNumber": 70,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit071.kit",
+      "fileType": "kit",
+      "slotNumber": 71,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit072.kit",
+      "fileType": "kit",
+      "slotNumber": 72,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit073.kit",
+      "fileType": "kit",
+      "slotNumber": 73,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit074.kit",
+      "fileType": "kit",
+      "slotNumber": 74,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit075.kit",
+      "fileType": "kit",
+      "slotNumber": 75,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit076.kit",
+      "fileType": "kit",
+      "slotNumber": 76,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit077.kit",
+      "fileType": "kit",
+      "slotNumber": 77,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit078.kit",
+      "fileType": "kit",
+      "slotNumber": 78,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit079.kit",
+      "fileType": "kit",
+      "slotNumber": 79,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit080.kit",
+      "fileType": "kit",
+      "slotNumber": 80,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit081.kit",
+      "fileType": "kit",
+      "slotNumber": 81,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit082.kit",
+      "fileType": "kit",
+      "slotNumber": 82,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit083.kit",
+      "fileType": "kit",
+      "slotNumber": 83,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit084.kit",
+      "fileType": "kit",
+      "slotNumber": 84,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit085.kit",
+      "fileType": "kit",
+      "slotNumber": 85,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit086.kit",
+      "fileType": "kit",
+      "slotNumber": 86,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit087.kit",
+      "fileType": "kit",
+      "slotNumber": 87,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit088.kit",
+      "fileType": "kit",
+      "slotNumber": 88,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit089.kit",
+      "fileType": "kit",
+      "slotNumber": 89,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit090.kit",
+      "fileType": "kit",
+      "slotNumber": 90,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit091.kit",
+      "fileType": "kit",
+      "slotNumber": 91,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit092.kit",
+      "fileType": "kit",
+      "slotNumber": 92,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit093.kit",
+      "fileType": "kit",
+      "slotNumber": 93,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit094.kit",
+      "fileType": "kit",
+      "slotNumber": 94,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit095.kit",
+      "fileType": "kit",
+      "slotNumber": 95,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit096.kit",
+      "fileType": "kit",
+      "slotNumber": 96,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit097.kit",
+      "fileType": "kit",
+      "slotNumber": 97,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit098.kit",
+      "fileType": "kit",
+      "slotNumber": 98,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit099.kit",
+      "fileType": "kit",
+      "slotNumber": 99,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Kit100.kit",
+      "fileType": "kit",
+      "slotNumber": 100,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn001.ptn",
+      "fileType": "pattern",
+      "slotNumber": 1,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn002.ptn",
+      "fileType": "pattern",
+      "slotNumber": 2,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn003.ptn",
+      "fileType": "pattern",
+      "slotNumber": 3,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn004.ptn",
+      "fileType": "pattern",
+      "slotNumber": 4,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn005.ptn",
+      "fileType": "pattern",
+      "slotNumber": 5,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn006.ptn",
+      "fileType": "pattern",
+      "slotNumber": 6,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn007.ptn",
+      "fileType": "pattern",
+      "slotNumber": 7,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn008.ptn",
+      "fileType": "pattern",
+      "slotNumber": 8,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn009.ptn",
+      "fileType": "pattern",
+      "slotNumber": 9,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn010.ptn",
+      "fileType": "pattern",
+      "slotNumber": 10,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn011.ptn",
+      "fileType": "pattern",
+      "slotNumber": 11,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn012.ptn",
+      "fileType": "pattern",
+      "slotNumber": 12,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn013.ptn",
+      "fileType": "pattern",
+      "slotNumber": 13,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn014.ptn",
+      "fileType": "pattern",
+      "slotNumber": 14,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn015.ptn",
+      "fileType": "pattern",
+      "slotNumber": 15,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn016.ptn",
+      "fileType": "pattern",
+      "slotNumber": 16,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn017.ptn",
+      "fileType": "pattern",
+      "slotNumber": 17,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn018.ptn",
+      "fileType": "pattern",
+      "slotNumber": 18,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn019.ptn",
+      "fileType": "pattern",
+      "slotNumber": 19,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn020.ptn",
+      "fileType": "pattern",
+      "slotNumber": 20,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn021.ptn",
+      "fileType": "pattern",
+      "slotNumber": 21,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn022.ptn",
+      "fileType": "pattern",
+      "slotNumber": 22,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn023.ptn",
+      "fileType": "pattern",
+      "slotNumber": 23,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn024.ptn",
+      "fileType": "pattern",
+      "slotNumber": 24,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn025.ptn",
+      "fileType": "pattern",
+      "slotNumber": 25,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn026.ptn",
+      "fileType": "pattern",
+      "slotNumber": 26,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn027.ptn",
+      "fileType": "pattern",
+      "slotNumber": 27,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn028.ptn",
+      "fileType": "pattern",
+      "slotNumber": 28,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn029.ptn",
+      "fileType": "pattern",
+      "slotNumber": 29,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn030.ptn",
+      "fileType": "pattern",
+      "slotNumber": 30,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn031.ptn",
+      "fileType": "pattern",
+      "slotNumber": 31,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn032.ptn",
+      "fileType": "pattern",
+      "slotNumber": 32,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn033.ptn",
+      "fileType": "pattern",
+      "slotNumber": 33,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn034.ptn",
+      "fileType": "pattern",
+      "slotNumber": 34,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn035.ptn",
+      "fileType": "pattern",
+      "slotNumber": 35,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn036.ptn",
+      "fileType": "pattern",
+      "slotNumber": 36,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn037.ptn",
+      "fileType": "pattern",
+      "slotNumber": 37,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn038.ptn",
+      "fileType": "pattern",
+      "slotNumber": 38,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn039.ptn",
+      "fileType": "pattern",
+      "slotNumber": 39,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn040.ptn",
+      "fileType": "pattern",
+      "slotNumber": 40,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn041.ptn",
+      "fileType": "pattern",
+      "slotNumber": 41,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn042.ptn",
+      "fileType": "pattern",
+      "slotNumber": 42,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn043.ptn",
+      "fileType": "pattern",
+      "slotNumber": 43,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn044.ptn",
+      "fileType": "pattern",
+      "slotNumber": 44,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn045.ptn",
+      "fileType": "pattern",
+      "slotNumber": 45,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn046.ptn",
+      "fileType": "pattern",
+      "slotNumber": 46,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn047.ptn",
+      "fileType": "pattern",
+      "slotNumber": 47,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn048.ptn",
+      "fileType": "pattern",
+      "slotNumber": 48,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn049.ptn",
+      "fileType": "pattern",
+      "slotNumber": 49,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn050.ptn",
+      "fileType": "pattern",
+      "slotNumber": 50,
+      "sizeBytes": 144,
+      "isUserSlot": false
+    },
+    {
+      "fileName": "Ptn051.ptn",
+      "fileType": "pattern",
+      "slotNumber": 51,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn052.ptn",
+      "fileType": "pattern",
+      "slotNumber": 52,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn053.ptn",
+      "fileType": "pattern",
+      "slotNumber": 53,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn054.ptn",
+      "fileType": "pattern",
+      "slotNumber": 54,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn055.ptn",
+      "fileType": "pattern",
+      "slotNumber": 55,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn056.ptn",
+      "fileType": "pattern",
+      "slotNumber": 56,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn057.ptn",
+      "fileType": "pattern",
+      "slotNumber": 57,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn058.ptn",
+      "fileType": "pattern",
+      "slotNumber": 58,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn059.ptn",
+      "fileType": "pattern",
+      "slotNumber": 59,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn060.ptn",
+      "fileType": "pattern",
+      "slotNumber": 60,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn061.ptn",
+      "fileType": "pattern",
+      "slotNumber": 61,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn062.ptn",
+      "fileType": "pattern",
+      "slotNumber": 62,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn063.ptn",
+      "fileType": "pattern",
+      "slotNumber": 63,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn064.ptn",
+      "fileType": "pattern",
+      "slotNumber": 64,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn065.ptn",
+      "fileType": "pattern",
+      "slotNumber": 65,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn066.ptn",
+      "fileType": "pattern",
+      "slotNumber": 66,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn067.ptn",
+      "fileType": "pattern",
+      "slotNumber": 67,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn068.ptn",
+      "fileType": "pattern",
+      "slotNumber": 68,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn069.ptn",
+      "fileType": "pattern",
+      "slotNumber": 69,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn070.ptn",
+      "fileType": "pattern",
+      "slotNumber": 70,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn071.ptn",
+      "fileType": "pattern",
+      "slotNumber": 71,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn072.ptn",
+      "fileType": "pattern",
+      "slotNumber": 72,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn073.ptn",
+      "fileType": "pattern",
+      "slotNumber": 73,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn074.ptn",
+      "fileType": "pattern",
+      "slotNumber": 74,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn075.ptn",
+      "fileType": "pattern",
+      "slotNumber": 75,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn076.ptn",
+      "fileType": "pattern",
+      "slotNumber": 76,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn077.ptn",
+      "fileType": "pattern",
+      "slotNumber": 77,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn078.ptn",
+      "fileType": "pattern",
+      "slotNumber": 78,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn079.ptn",
+      "fileType": "pattern",
+      "slotNumber": 79,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn080.ptn",
+      "fileType": "pattern",
+      "slotNumber": 80,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn081.ptn",
+      "fileType": "pattern",
+      "slotNumber": 81,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn082.ptn",
+      "fileType": "pattern",
+      "slotNumber": 82,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn083.ptn",
+      "fileType": "pattern",
+      "slotNumber": 83,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn084.ptn",
+      "fileType": "pattern",
+      "slotNumber": 84,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn085.ptn",
+      "fileType": "pattern",
+      "slotNumber": 85,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn086.ptn",
+      "fileType": "pattern",
+      "slotNumber": 86,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn087.ptn",
+      "fileType": "pattern",
+      "slotNumber": 87,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn088.ptn",
+      "fileType": "pattern",
+      "slotNumber": 88,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn089.ptn",
+      "fileType": "pattern",
+      "slotNumber": 89,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn090.ptn",
+      "fileType": "pattern",
+      "slotNumber": 90,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn091.ptn",
+      "fileType": "pattern",
+      "slotNumber": 91,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn092.ptn",
+      "fileType": "pattern",
+      "slotNumber": 92,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn093.ptn",
+      "fileType": "pattern",
+      "slotNumber": 93,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn094.ptn",
+      "fileType": "pattern",
+      "slotNumber": 94,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn095.ptn",
+      "fileType": "pattern",
+      "slotNumber": 95,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn096.ptn",
+      "fileType": "pattern",
+      "slotNumber": 96,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn097.ptn",
+      "fileType": "pattern",
+      "slotNumber": 97,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn098.ptn",
+      "fileType": "pattern",
+      "slotNumber": 98,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn099.ptn",
+      "fileType": "pattern",
+      "slotNumber": 99,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Ptn100.ptn",
+      "fileType": "pattern",
+      "slotNumber": 100,
+      "sizeBytes": 144,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song001.song",
+      "fileType": "song",
+      "slotNumber": 1,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song002.song",
+      "fileType": "song",
+      "slotNumber": 2,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song003.song",
+      "fileType": "song",
+      "slotNumber": 3,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song004.song",
+      "fileType": "song",
+      "slotNumber": 4,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song005.song",
+      "fileType": "song",
+      "slotNumber": 5,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song006.song",
+      "fileType": "song",
+      "slotNumber": 6,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song007.song",
+      "fileType": "song",
+      "slotNumber": 7,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song008.song",
+      "fileType": "song",
+      "slotNumber": 8,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song009.song",
+      "fileType": "song",
+      "slotNumber": 9,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song010.song",
+      "fileType": "song",
+      "slotNumber": 10,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song011.song",
+      "fileType": "song",
+      "slotNumber": 11,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song012.song",
+      "fileType": "song",
+      "slotNumber": 12,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song013.song",
+      "fileType": "song",
+      "slotNumber": 13,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song014.song",
+      "fileType": "song",
+      "slotNumber": 14,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song015.song",
+      "fileType": "song",
+      "slotNumber": 15,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song016.song",
+      "fileType": "song",
+      "slotNumber": 16,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song017.song",
+      "fileType": "song",
+      "slotNumber": 17,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song018.song",
+      "fileType": "song",
+      "slotNumber": 18,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song019.song",
+      "fileType": "song",
+      "slotNumber": 19,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song020.song",
+      "fileType": "song",
+      "slotNumber": 20,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song021.song",
+      "fileType": "song",
+      "slotNumber": 21,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song022.song",
+      "fileType": "song",
+      "slotNumber": 22,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song023.song",
+      "fileType": "song",
+      "slotNumber": 23,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song024.song",
+      "fileType": "song",
+      "slotNumber": 24,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song025.song",
+      "fileType": "song",
+      "slotNumber": 25,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song026.song",
+      "fileType": "song",
+      "slotNumber": 26,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song027.song",
+      "fileType": "song",
+      "slotNumber": 27,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song028.song",
+      "fileType": "song",
+      "slotNumber": 28,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song029.song",
+      "fileType": "song",
+      "slotNumber": 29,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song030.song",
+      "fileType": "song",
+      "slotNumber": 30,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song031.song",
+      "fileType": "song",
+      "slotNumber": 31,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song032.song",
+      "fileType": "song",
+      "slotNumber": 32,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song033.song",
+      "fileType": "song",
+      "slotNumber": 33,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song034.song",
+      "fileType": "song",
+      "slotNumber": 34,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song035.song",
+      "fileType": "song",
+      "slotNumber": 35,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song036.song",
+      "fileType": "song",
+      "slotNumber": 36,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song037.song",
+      "fileType": "song",
+      "slotNumber": 37,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song038.song",
+      "fileType": "song",
+      "slotNumber": 38,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song039.song",
+      "fileType": "song",
+      "slotNumber": 39,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song040.song",
+      "fileType": "song",
+      "slotNumber": 40,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song041.song",
+      "fileType": "song",
+      "slotNumber": 41,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song042.song",
+      "fileType": "song",
+      "slotNumber": 42,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song043.song",
+      "fileType": "song",
+      "slotNumber": 43,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song044.song",
+      "fileType": "song",
+      "slotNumber": 44,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song045.song",
+      "fileType": "song",
+      "slotNumber": 45,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song046.song",
+      "fileType": "song",
+      "slotNumber": 46,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song047.song",
+      "fileType": "song",
+      "slotNumber": 47,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song048.song",
+      "fileType": "song",
+      "slotNumber": 48,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song049.song",
+      "fileType": "song",
+      "slotNumber": 49,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song050.song",
+      "fileType": "song",
+      "slotNumber": 50,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song051.song",
+      "fileType": "song",
+      "slotNumber": 51,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song052.song",
+      "fileType": "song",
+      "slotNumber": 52,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song053.song",
+      "fileType": "song",
+      "slotNumber": 53,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song054.song",
+      "fileType": "song",
+      "slotNumber": 54,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song055.song",
+      "fileType": "song",
+      "slotNumber": 55,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song056.song",
+      "fileType": "song",
+      "slotNumber": 56,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song057.song",
+      "fileType": "song",
+      "slotNumber": 57,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song058.song",
+      "fileType": "song",
+      "slotNumber": 58,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song059.song",
+      "fileType": "song",
+      "slotNumber": 59,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song060.song",
+      "fileType": "song",
+      "slotNumber": 60,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song061.song",
+      "fileType": "song",
+      "slotNumber": 61,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song062.song",
+      "fileType": "song",
+      "slotNumber": 62,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song063.song",
+      "fileType": "song",
+      "slotNumber": 63,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song064.song",
+      "fileType": "song",
+      "slotNumber": 64,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song065.song",
+      "fileType": "song",
+      "slotNumber": 65,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song066.song",
+      "fileType": "song",
+      "slotNumber": 66,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song067.song",
+      "fileType": "song",
+      "slotNumber": 67,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song068.song",
+      "fileType": "song",
+      "slotNumber": 68,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song069.song",
+      "fileType": "song",
+      "slotNumber": 69,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song070.song",
+      "fileType": "song",
+      "slotNumber": 70,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song071.song",
+      "fileType": "song",
+      "slotNumber": 71,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song072.song",
+      "fileType": "song",
+      "slotNumber": 72,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song073.song",
+      "fileType": "song",
+      "slotNumber": 73,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song074.song",
+      "fileType": "song",
+      "slotNumber": 74,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song075.song",
+      "fileType": "song",
+      "slotNumber": 75,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song076.song",
+      "fileType": "song",
+      "slotNumber": 76,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song077.song",
+      "fileType": "song",
+      "slotNumber": 77,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song078.song",
+      "fileType": "song",
+      "slotNumber": 78,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song079.song",
+      "fileType": "song",
+      "slotNumber": 79,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song080.song",
+      "fileType": "song",
+      "slotNumber": 80,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song081.song",
+      "fileType": "song",
+      "slotNumber": 81,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song082.song",
+      "fileType": "song",
+      "slotNumber": 82,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song083.song",
+      "fileType": "song",
+      "slotNumber": 83,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song084.song",
+      "fileType": "song",
+      "slotNumber": 84,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song085.song",
+      "fileType": "song",
+      "slotNumber": 85,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song086.song",
+      "fileType": "song",
+      "slotNumber": 86,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song087.song",
+      "fileType": "song",
+      "slotNumber": 87,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song088.song",
+      "fileType": "song",
+      "slotNumber": 88,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song089.song",
+      "fileType": "song",
+      "slotNumber": 89,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song090.song",
+      "fileType": "song",
+      "slotNumber": 90,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song091.song",
+      "fileType": "song",
+      "slotNumber": 91,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song092.song",
+      "fileType": "song",
+      "slotNumber": 92,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song093.song",
+      "fileType": "song",
+      "slotNumber": 93,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song094.song",
+      "fileType": "song",
+      "slotNumber": 94,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song095.song",
+      "fileType": "song",
+      "slotNumber": 95,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song096.song",
+      "fileType": "song",
+      "slotNumber": 96,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song097.song",
+      "fileType": "song",
+      "slotNumber": 97,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song098.song",
+      "fileType": "song",
+      "slotNumber": 98,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song099.song",
+      "fileType": "song",
+      "slotNumber": 99,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Song100.song",
+      "fileType": "song",
+      "slotNumber": 100,
+      "sizeBytes": 268,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Config001.map",
+      "fileType": "map",
+      "slotNumber": 1,
+      "sizeBytes": 62,
+      "isUserSlot": true
+    }
+  ]
+}

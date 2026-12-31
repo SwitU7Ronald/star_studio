@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "name": "Acoustic 1",
+    "masterVolume": 28,
+    "category": "Acoustic",
+    "pads": [
+      { "padIndex": 0, "padName": "Pad 1", "layers": [{ "layerIndex": 0, "voiceId": 688, "voiceName": "Cymbal 12A", "volume": 26, "pan": -4, "reverb": 18, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 1, "padName": "Pad 2", "layers": [{ "layerIndex": 0, "voiceId": 339, "voiceName": "Tom Accoustic 01 B1", "volume": 28, "pan": -2, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 2, "padName": "Pad 3", "layers": [{ "layerIndex": 0, "voiceId": 341, "voiceName": "Tom Accoustic 01 C1", "volume": 28, "pan": 2, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 3, "padName": "Pad 4", "layers": [{ "layerIndex": 0, "voiceId": 708, "voiceName": "Ride Cymbal Accoustic 6", "volume": 25, "pan": 4, "reverb": 16, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 4, "padName": "Pad 5", "layers": [{ "layerIndex": 0, "voiceId": 12, "voiceName": "Kick Acoustic 01", "volume": 32, "pan": 0, "reverb": 8, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 5, "padName": "Pad 6", "layers": [{ "layerIndex": 0, "voiceId": 273, "voiceName": "Snare Power", "volume": 30, "pan": 0, "reverb": 16, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 6, "padName": "Pad 7 HH CL", "layers": [{ "layerIndex": 0, "voiceId": 545, "voiceName": "Hi-Hat Accoustic 09 Closed 1", "volume": 26, "pan": -3, "reverb": 10, "pitch": 0, "repeat": false, "exclusiveGroup": 1 }] },
+      { "padIndex": 7, "padName": "Pad 8 HH OP", "layers": [{ "layerIndex": 0, "voiceId": 553, "voiceName": "Hi-Hat Accoustic 07 Open", "volume": 26, "pan": -3, "reverb": 12, "pitch": 0, "repeat": false, "exclusiveGroup": 1 }] },
+      { "padIndex": 8, "padName": "Pad 9", "layers": [{ "layerIndex": 0, "voiceId": 829, "voiceName": "Cowbell 4", "volume": 24, "pan": 3, "reverb": 12, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 9, "padName": "Pad 9 R", "layers": [{ "layerIndex": 0, "voiceId": 810, "voiceName": "Claves 1", "volume": 22, "pan": 3, "reverb": 10, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 10, "padName": "Pad 10", "layers": [{ "layerIndex": 0, "voiceId": 826, "voiceName": "Timbale 1 High", "volume": 26, "pan": 2, "reverb": 15, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 11, "padName": "Pad 10 R", "layers": [{ "layerIndex": 0, "voiceId": 831, "voiceName": "Timbale 1 Low", "volume": 26, "pan": 2, "reverb": 15, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 12, "padName": "Pad 11 PDL", "layers": [{ "layerIndex": 0, "voiceId": 12, "voiceName": "Kick Acoustic 01", "volume": 32, "pan": 0, "reverb": 8, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 13, "padName": "Pad 12 PDL", "layers": [{ "layerIndex": 0, "voiceId": 548, "voiceName": "Hi-Hat Accoustic 10 Pedal", "volume": 26, "pan": -3, "reverb": 10, "pitch": 0, "repeat": false, "exclusiveGroup": 1 }] },
+      { "padIndex": 14, "padName": "Pad 12 SPL", "layers": [{ "layerIndex": 0, "voiceId": 813, "voiceName": "Pandeiro 05 Choke", "volume": 24, "pan": 1, "reverb": 12, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Indian Garba Dandiya",
+    "masterVolume": 30,
+    "category": "Indian",
+    "pads": [
+      { "padIndex": 0, "padName": "Pad 1", "layers": [{ "layerIndex": 0, "voiceId": 835, "voiceName": "Tambourine Indian 10 Roll", "volume": 28, "pan": -2, "reverb": 20, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 1, "padName": "Pad 2", "layers": [{ "layerIndex": 0, "voiceId": 860, "voiceName": "Tambourine Indian 01", "volume": 28, "pan": -1, "reverb": 16, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 2, "padName": "Pad 3", "layers": [{ "layerIndex": 0, "voiceId": 861, "voiceName": "Tambourine Indian 02", "volume": 28, "pan": 1, "reverb": 16, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 3, "padName": "Pad 4", "layers": [{ "layerIndex": 0, "voiceId": 863, "voiceName": "Tambourine Indian 04", "volume": 28, "pan": 2, "reverb": 18, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 4, "padName": "Pad 5", "layers": [{ "layerIndex": 0, "voiceId": 820, "voiceName": "Surdo 1 (Dhol Bass)", "volume": 32, "pan": 0, "reverb": 10, "pitch": -2, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 5, "padName": "Pad 6", "layers": [{ "layerIndex": 0, "voiceId": 814, "voiceName": "Pandeiro 08 Side Edge", "volume": 30, "pan": 0, "reverb": 14, "pitch": 1, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 6, "padName": "Pad 7 HH CL", "layers": [{ "layerIndex": 0, "voiceId": 810, "voiceName": "Claves 1 (Dandiya Click)", "volume": 28, "pan": -3, "reverb": 12, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 7, "padName": "Pad 8 HH OP", "layers": [{ "layerId": 0, "voiceId": 839, "voiceName": "Maracas 1", "volume": 26, "pan": 3, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 8, "padName": "Pad 9", "layers": [{ "layerIndex": 0, "voiceId": 826, "voiceName": "Timbale 1 High", "volume": 28, "pan": -2, "reverb": 16, "pitch": 2, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 9, "padName": "Pad 9 R", "layers": [{ "layerIndex": 0, "voiceId": 818, "voiceName": "Claves 2", "volume": 26, "pan": 2, "reverb": 12, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 10, "padName": "Pad 10", "layers": [{ "layerIndex": 0, "voiceId": 822, "voiceName": "Cowbell Synth 5", "volume": 26, "pan": 1, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 11, "padName": "Pad 10 R", "layers": [{ "layerIndex": 0, "voiceId": 811, "voiceName": "Surdo 3", "volume": 28, "pan": -1, "reverb": 12, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 12, "padName": "Pad 11 PDL", "layers": [{ "layerIndex": 0, "voiceId": 820, "voiceName": "Surdo 1 (Dhol Bass)", "volume": 32, "pan": 0, "reverb": 10, "pitch": -2, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 13, "padName": "Pad 12 PDL", "layers": [{ "layerIndex": 0, "voiceId": 834, "voiceName": "Tambourine Indian 08", "volume": 26, "pan": -2, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 14, "padName": "Pad 12 SPL", "layers": [{ "layerIndex": 0, "voiceId": 866, "voiceName": "Tambourine Indian 07", "volume": 26, "pan": 2, "reverb": 15, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Keertan & Bhajan",
+    "masterVolume": 29,
+    "category": "Indian",
+    "pads": [
+      { "padIndex": 0, "padName": "Pad 1", "layers": [{ "layerIndex": 0, "voiceId": 835, "voiceName": "Tambourine Indian 10 Roll", "volume": 27, "pan": -3, "reverb": 22, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 1, "padName": "Pad 2", "layers": [{ "layerIndex": 0, "voiceId": 847, "voiceName": "Surdo Mute (Bayan Slide)", "volume": 30, "pan": -1, "reverb": 14, "pitch": -1, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 2, "padName": "Pad 3", "layers": [{ "layerIndex": 0, "voiceId": 813, "voiceName": "Pandeiro 05 Choke (Dayan Ta)", "volume": 30, "pan": 1, "reverb": 14, "pitch": 1, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 3, "padName": "Pad 4", "layers": [{ "layerIndex": 0, "voiceId": 814, "voiceName": "Pandeiro 08 Side (Dayan Tin)", "volume": 28, "pan": 3, "reverb": 16, "pitch": 2, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 4, "padName": "Pad 5", "layers": [{ "layerIndex": 0, "voiceId": 820, "voiceName": "Surdo 1 (Dholak Ge)", "volume": 32, "pan": 0, "reverb": 12, "pitch": -2, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 5, "padName": "Pad 6", "layers": [{ "layerIndex": 0, "voiceId": 816, "voiceName": "Pandeiro 01 (Dholak Ta)", "volume": 30, "pan": 0, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 6, "padName": "Pad 7 HH CL", "layers": [{ "layerIndex": 0, "voiceId": 860, "voiceName": "Tambourine Indian 01 (Khartal)", "volume": 28, "pan": -2, "reverb": 16, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 7, "padName": "Pad 8 HH OP", "layers": [{ "layerIndex": 0, "voiceId": 863, "voiceName": "Tambourine Indian 04 (Ghungroo)", "volume": 26, "pan": 2, "reverb": 20, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 8, "padName": "Pad 9", "layers": [{ "layerIndex": 0, "voiceId": 826, "voiceName": "Timbale 1 High", "volume": 26, "pan": -2, "reverb": 15, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 9, "padName": "Pad 9 R", "layers": [{ "layerIndex": 0, "voiceId": 810, "voiceName": "Claves 1", "volume": 25, "pan": 2, "reverb": 12, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 10, "padName": "Pad 10", "layers": [{ "layerIndex": 0, "voiceId": 845, "voiceName": "Surdo 2", "volume": 28, "pan": -1, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 11, "padName": "Pad 10 R", "layers": [{ "layerIndex": 0, "voiceId": 846, "voiceName": "Maracas 4", "volume": 24, "pan": 1, "reverb": 14, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 12, "padName": "Pad 11 PDL", "layers": [{ "layerIndex": 0, "voiceId": 820, "voiceName": "Surdo 1 (Dholak Ge)", "volume": 32, "pan": 0, "reverb": 12, "pitch": -2, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 13, "padName": "Pad 12 PDL", "layers": [{ "layerIndex": 0, "voiceId": 864, "voiceName": "Tambourine Indian 05", "volume": 26, "pan": -2, "reverb": 16, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] },
+      { "padIndex": 14, "padName": "Pad 12 SPL", "layers": [{ "layerIndex": 0, "voiceId": 865, "voiceName": "Tambourine Indian 06", "volume": 26, "pan": 2, "reverb": 16, "pitch": 0, "repeat": false, "exclusiveGroup": 0 }] }
+    ]
+  }
+]

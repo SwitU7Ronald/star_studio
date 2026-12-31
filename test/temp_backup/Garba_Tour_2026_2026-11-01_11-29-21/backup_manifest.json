@@ -1,0 +1,32 @@
+{
+  "title": "Garba Tour 2026",
+  "description": "Custom tuned Indian Dholak and Garba kits for stage performance",
+  "createdAt": "2026-11-01T11:29:21.494376",
+  "hardwareModel": "Rockstar PAD20 PRO ADVANCED",
+  "deviceUsbVidPid": "VID_0A67&PID_8E00",
+  "appVersion": "2.0.0",
+  "firmwareRomProtection": "Active (Factory ROM 001-050 read-only, User Flash 051-100 backed up)",
+  "summary": {
+    "totalFiles": 2,
+    "kitCount": 1,
+    "patternCount": 0,
+    "songCount": 0,
+    "mapCount": 1
+  },
+  "files": [
+    {
+      "fileName": "Kit051.kit",
+      "fileType": "kit",
+      "slotNumber": 51,
+      "sizeBytes": 384,
+      "isUserSlot": true
+    },
+    {
+      "fileName": "Config001.map",
+      "fileType": "map",
+      "slotNumber": 1,
+      "sizeBytes": 62,
+      "isUserSlot": true
+    }
+  ]
+}

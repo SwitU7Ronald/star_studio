@@ -1,0 +1,21 @@
+{
+  "name": "Factory Default",
+  "fileName": "Config000.map",
+  "mappings": [
+    { "padIndex": 0, "padName": "Pad 1", "midiNote": 49, "noteName": "C#3", "description": "Crash Cymbal 1" },
+    { "padIndex": 1, "padName": "Pad 2", "midiNote": 48, "noteName": "C3", "description": "High-Mid Tom" },
+    { "padIndex": 2, "padName": "Pad 3", "midiNote": 45, "noteName": "A2", "description": "Low Tom" },
+    { "padIndex": 3, "padName": "Pad 4", "midiNote": 51, "noteName": "D#3", "description": "Ride Cymbal" },
+    { "padIndex": 4, "padName": "Pad 5", "midiNote": 36, "noteName": "C2", "description": "Bass Drum (Kick)" },
+    { "padIndex": 5, "padName": "Pad 6", "midiNote": 38, "noteName": "D2", "description": "Acoustic Snare" },
+    { "padIndex": 6, "padName": "Pad 7 HH CL", "midiNote": 42, "noteName": "F#2", "description": "Closed Hi-Hat" },
+    { "padIndex": 7, "padName": "Pad 8 HH OP", "midiNote": 46, "noteName": "A#2", "description": "Open Hi-Hat" },
+    { "padIndex": 8, "padName": "Pad 9", "midiNote": 43, "noteName": "G2", "description": "External Trigger 1 (Head)" },
+    { "padIndex": 9, "padName": "Pad 9 R", "midiNote": 58, "noteName": "A#3", "description": "External Trigger 1 (Rim)" },
+    { "padIndex": 10, "padName": "Pad 10", "midiNote": 57, "noteName": "A3", "description": "External Trigger 2 (Head)" },
+    { "padIndex": 11, "padName": "Pad 10 R", "midiNote": 52, "noteName": "E3", "description": "External Trigger 2 (Rim)" },
+    { "padIndex": 12, "padName": "Pad 11 PDL", "midiNote": 35, "noteName": "B1", "description": "Kick Pedal" },
+    { "padIndex": 13, "padName": "Pad 12 PDL", "midiNote": 44, "noteName": "G#2", "description": "Hi-Hat Control Pedal" },
+    { "padIndex": 14, "padName": "Pad 12 SPL", "midiNote": 39, "noteName": "D#2", "description": "Hand Clap / Split" }
+  ]
+}
